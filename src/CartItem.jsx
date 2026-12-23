@@ -98,7 +98,7 @@ const CartItem = ({ onContinueShopping }) => {
         <br />
         <button
           className="get-started-button1"
-          onClick={() => alert('Checkout is not part of this project. Thank you for shopping at Paradise Nursery!')}
+          onClick={() => alert('Checkout is coming soon! Thank you for shopping at Paradise Nursery.')}
         >
           Checkout
         </button>

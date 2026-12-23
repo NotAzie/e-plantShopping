@@ -169,6 +169,12 @@ body {
     justify-content: center;
     line-height: 1;
 }
+.cart-label{
+    color: #fff;
+    margin-left: 10px;
+    font-size: 18px;
+    font-weight: bold;
+}
 .plantname_heading{
    display: flex;
    align-items: center;

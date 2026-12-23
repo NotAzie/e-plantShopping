@@ -287,6 +287,11 @@ function ProductList({ onHomeClick }) {
         </div>
         <div style={styleObjUl}>
           <div>
+            <a href="#" onClick={(e) => handleHomeClick(e)} style={styleA}>
+              Home
+            </a>
+          </div>
+          <div>
             <a href="#" onClick={(e) => handlePlantsClick(e)} style={styleA}>
               Plants
             </a>
@@ -316,6 +321,7 @@ function ProductList({ onHomeClick }) {
                 </svg>
                 <span className="cart_quantity_count">{cartCount}</span>
               </h1>
+              <span className="cart-label">Cart</span>
             </a>
           </div>
         </div>
